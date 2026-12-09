@@ -160,7 +160,7 @@ export const entries: PortfolioEntry[] = [
       { label: { en: "Heart-sound manuscript", zh: "心音研究稿件" }, href: "/portfolio/cardiac-acoustics-manuscript" },
     ],
     detail: [
-      { heading: { en: "Conference and manuscript", zh: "会议与稿件进展" }, body: { en: "The study abstract was accepted for poster presentation at the IEEE EMBS International Conference on Biomedical and Health Informatics. Poster 57 is scheduled for 15 December 2026 at The Chinese University of Hong Kong. The first-author journal manuscript is in final preparation.", zh: "研究摘要获 IEEE 工程医学与生物学学会生物医学与健康信息学国际会议接收。第 57 号海报定于 2026 年 12 月 15 日在香港中文大学展示。第一作者期刊稿件正在做投稿前的最后准备。" } },
+      { heading: { en: "Conference and manuscript", zh: "会议与稿件进展" }, body: { en: "The study abstract was accepted for poster presentation at IEEE EMBS BHI 2026 in Hong Kong. The first-author journal manuscript is in final preparation.", zh: "研究摘要获 IEEE EMBS BHI 2026 接收，将在香港作海报展示。第一作者期刊稿件正在做投稿前的最后准备。" } },
       { heading: { en: "Why the acquisition question matters", zh: "为什么先研究采集可行性" }, body: { en: "Patients with suspected coronary artery disease (CAD) often enter costly imaging pathways, although many do not have obstructive disease. A quick, inexpensive, non-invasive acoustic triage test could help direct imaging toward patients most likely to benefit, particularly if patients can operate the sensor themselves. Exercise may expose cardiac acoustic features that are subtle at rest, but movement, breathing and unstable contact can obscure the same signals. I investigated whether recovery provides a usable interval after movement stops but before the exercise response has subsided.", zh: "疑似冠状动脉疾病（CAD）患者常需接受资源密集的影像检查，但其中许多人并无阻塞性病变。快速、低成本、无创的声学初筛若能由患者自行操作，可能帮助将影像资源用于更需要的人。运动可能放大静息时不明显的心脏声学特征，却也带来动作、呼吸与接触不稳伪影。因此，我考察运动停止但生理反应尚未消退的恢复期，能否提供可用的采集窗口。" } },
       { heading: { en: "Designing and running the volunteer study", zh: "设计并开展健康受试者研究" }, body: { en: "I led protocol preparation, ethics documentation and recruitment for a prospective study in 39 healthy adults. I adapted the Python acquisition interface and guided participants as they positioned and held the six-sensor Biophonics Patch 2. Three attempts at each of the tricuspid and mitral sites produced 234 recordings and 936 recording-state observations. Each four-minute recording included 40 seconds of rest, 60 seconds of cycling, 60 seconds of early recovery and 80 seconds of late recovery. My work connected participant-facing acquisition, pseudonymised data management and downstream analysis.", zh: "我负责方案与伦理材料准备、受试者招募，并在 39 名健康成年人中开展前瞻性研究。我调整了 Python 采集界面，并指导受试者定位和手持六传感器 Biophonics Patch 2。三尖瓣区与二尖瓣区各采集三次，共得到 234 条记录、936 个“记录—阶段”观测。每条四分钟记录包括静息 40 秒、骑行 60 秒、早期恢复 60 秒与晚期恢复 80 秒。我的工作贯穿受试者采集流程、假名化数据管理与后续分析。" } },
       { heading: { en: "Making signal quality measurable", zh: "把信号质量转化为明确结局" }, body: { en: "I checked automated S1–systole–S2–diastole labels visually and by listening, correcting boundaries where possible. The frequency-domain SNR estimator was evaluated in overlapping eight-second windows. Acquisition success meant at least one eligible window reaching 8 dB on the best available channel; unavailable estimates counted as failures. I analysed continuous SNR using linear mixed-effects models, threshold success using a Bayesian logistic mixed model, and heart-rate trajectories using additive mixed models with serial-correlation adjustment. Participant-cluster bootstrapping preserved the repeated-measures structure.", zh: "我通过波形与听音核验自动生成的 S1—收缩期—S2—舒张期标签，并在能够确认时校正边界。频域 SNR 在重叠的 8 秒窗口中计算；只要某阶段至少一个有效窗口的最佳通道达到 8 dB，即记为采集成功，无有效估计则记为失败。我分别用线性混合模型分析连续 SNR、贝叶斯 logistic 混合模型分析达标率、包含序列相关校正的广义加性混合模型分析心率轨迹，并以受试者为单位进行聚类自助重采样，保留重复测量结构。" } },
@@ -310,40 +310,6 @@ export const entries: PortfolioEntry[] = [
     ],
   },
   {
-    slug: "ieee-bhi-2026-poster",
-    section: "publications",
-    year: "Dec 2026",
-    title: { en: "IEEE EMBS BHI 2026 poster", zh: "IEEE EMBS BHI 2026 海报" },
-    subtitle: { en: "Accepted abstract · The Chinese University of Hong Kong", zh: "摘要获接收 · 香港中文大学" },
-    summary: { en: "The Cambridge heart-sound study was accepted for poster presentation at the IEEE EMBS International Conference on Biomedical and Health Informatics. Poster 57 is scheduled for 15 December 2026 at CUHK.", zh: "剑桥心音研究摘要获 IEEE 工程医学与生物学学会生物医学与健康信息学国际会议接收。第 57 号海报定于 2026 年 12 月 15 日在香港中文大学展示。" },
-    tags: [{ en: "Accepted abstract", zh: "摘要获接收" }, { en: "Conference poster", zh: "会议海报" }, { en: "Cardiac acoustics", zh: "心脏声学" }],
-    links: [
-      { label: { en: "Official BHI 2026 programme", zh: "BHI 2026 官方议程" }, href: "https://bhi.embs.org/2026/program/program-overview/" },
-      { label: { en: "Cambridge heart-sound research", zh: "剑桥心音研究" }, href: "/portfolio/cardiac-acoustics" },
-      { label: { en: "Related journal manuscript", zh: "相关期刊稿件" }, href: "/portfolio/cardiac-acoustics-manuscript" },
-    ],
-    detail: [
-      { heading: { en: "Accepted poster abstract", zh: "获接收的海报摘要" }, body: { en: "Feng, S. I., Nussbaumer, M., Brubert, J., Rudd, J. H. F. & Agarwal, A. Signal Quality of Handheld Multi-sensor Heart-sound Recordings Before, During, and After Exercise. IEEE EMBS BHI 2026, Poster 57 (abstract 220).", zh: "Feng, S. I.、Nussbaumer, M.、Brubert, J.、Rudd, J. H. F. 和 Agarwal, A.。运动前、中及运动后的手持式多传感器心音记录信号质量。IEEE EMBS BHI 2026，第 57 号海报（摘要 220）。" } },
-      { heading: { en: "Presentation", zh: "展示安排" }, body: { en: "Poster Session 4 is scheduled for 15 December 2026, 11:45–13:15 Hong Kong time, in the Yasumoto International Academic Park lobby at The Chinese University of Hong Kong.", zh: "第 4 场海报展示定于 2026 年 12 月 15 日香港时间 11:45–13:15 在香港中文大学康本国际学术园大堂举行。" } },
-    ],
-  },
-  {
-    slug: "cardiac-acoustics-manuscript",
-    section: "publications",
-    year: "2026",
-    title: { en: "Handheld heart-sound recording around exercise", zh: "运动前后手持式心音记录" },
-    subtitle: { en: "First-author journal manuscript · Final preparation", zh: "第一作者期刊稿件 · 投稿前最后准备" },
-    summary: { en: "A healthy-volunteer feasibility study of handheld multi-sensor heart-sound recordings before, during and after exercise. The manuscript is in final preparation for journal submission.", zh: "一项在健康志愿者中开展的可行性研究，评估运动前、中和运动后手持式多传感器心音记录的质量。稿件正在做投稿前的最后准备。" },
-    tags: [{ en: "Manuscript in preparation", zh: "稿件准备中" }, { en: "First author", zh: "第一作者" }, { en: "Feasibility study", zh: "可行性研究" }],
-    links: [
-      { label: { en: "Cambridge heart-sound research", zh: "剑桥心音研究" }, href: "/portfolio/cardiac-acoustics" },
-      { label: { en: "IEEE EMBS BHI 2026 poster", zh: "IEEE EMBS BHI 2026 海报" }, href: "/portfolio/ieee-bhi-2026-poster" },
-    ],
-    detail: [
-      { heading: { en: "Manuscript", zh: "稿件" }, body: { en: "Feng, S. I., Nussbaumer, M., Brubert, J., Rudd, J. H. F. & Agarwal, A. Signal quality of handheld multi-sensor heart-sound recordings before, during and after exercise: a healthy-volunteer feasibility study. Manuscript in final preparation.", zh: "Feng, S. I.、Nussbaumer, M.、Brubert, J.、Rudd, J. H. F. 和 Agarwal, A.。运动前、中及运动后的手持式多传感器心音记录信号质量：健康志愿者可行性研究。稿件正在做投稿前的最后准备。" } },
-    ],
-  },
-  {
     slug: "spo2-directional-framework-paper",
     section: "publications",
     year: "2026",
@@ -361,6 +327,40 @@ export const entries: PortfolioEntry[] = [
     detail: [
       { heading: { en: "In brief", zh: "论文简述" }, body: { en: "The paper introduces a signed distance from the healthy relationship between mean oxygen saturation and entropy. Applied across four critical-illness cohorts, the measure identified distinct patterns of physiological dysregulation and an independent association with 30-day mortality in sepsis.", zh: "论文以健康人平均血氧与熵的关系为参照，提出带方向的偏离距离。该指标在四类危重病队列中呈现不同的生理失调模式，并在脓毒症中与 30 天死亡风险独立相关。" } },
       { heading: { en: "Contribution", zh: "个人贡献" }, body: { en: "As first author, I contributed to the conception and design of the work, data analysis and interpretation, and drafting and critical revision of the manuscript. The study grew from my UCL undergraduate research project into a peer-reviewed publication.", zh: "作为第一作者，我参与研究构思与设计、数据分析与解释，以及论文的撰写和关键修订。该研究由 UCL 本科科研课题发展为同行评议论文。" } },
+    ],
+  },
+  {
+    slug: "ieee-bhi-2026-poster",
+    section: "publications",
+    year: "Dec 2026",
+    title: { en: "IEEE EMBS BHI 2026 poster", zh: "IEEE EMBS BHI 2026 海报" },
+    subtitle: { en: "Accepted abstract", zh: "摘要获接收" },
+    summary: { en: "Heart-sound study accepted for poster presentation in Hong Kong.", zh: "心音研究摘要获接收，将在香港作海报展示。" },
+    tags: [{ en: "Accepted abstract", zh: "摘要获接收" }, { en: "Conference poster", zh: "会议海报" }, { en: "Cardiac acoustics", zh: "心脏声学" }],
+    links: [
+      { label: { en: "Official BHI 2026 programme", zh: "BHI 2026 官方议程" }, href: "https://bhi.embs.org/2026/program/program-overview/" },
+      { label: { en: "Cambridge heart-sound research", zh: "剑桥心音研究" }, href: "/portfolio/cardiac-acoustics" },
+      { label: { en: "Related journal manuscript", zh: "相关期刊稿件" }, href: "/portfolio/cardiac-acoustics-manuscript" },
+    ],
+    detail: [
+      { heading: { en: "Accepted poster abstract", zh: "获接收的海报摘要" }, body: { en: "Feng, S. I., Nussbaumer, M., Brubert, J., Rudd, J. H. F. & Agarwal, A. Signal Quality of Handheld Multi-sensor Heart-sound Recordings Before, During, and After Exercise. IEEE EMBS BHI 2026.", zh: "Feng, S. I.、Nussbaumer, M.、Brubert, J.、Rudd, J. H. F. 和 Agarwal, A.。运动前、中及运动后的手持式多传感器心音记录信号质量。IEEE EMBS BHI 2026。" } },
+      { heading: { en: "Presentation", zh: "海报展示" }, body: { en: "The poster presentation will take place at The Chinese University of Hong Kong.", zh: "海报将在香港中文大学展示。" } },
+    ],
+  },
+  {
+    slug: "cardiac-acoustics-manuscript",
+    section: "publications",
+    year: "2026",
+    title: { en: "Handheld heart-sound recording around exercise", zh: "运动前后手持式心音记录" },
+    subtitle: { en: "First-author journal manuscript · Final preparation", zh: "第一作者期刊稿件 · 投稿前最后准备" },
+    summary: { en: "A healthy-volunteer feasibility study of handheld multi-sensor heart-sound recordings before, during and after exercise. The manuscript is in final preparation for journal submission.", zh: "一项在健康志愿者中开展的可行性研究，评估运动前、中和运动后手持式多传感器心音记录的质量。稿件正在做投稿前的最后准备。" },
+    tags: [{ en: "Manuscript in preparation", zh: "稿件准备中" }, { en: "First author", zh: "第一作者" }, { en: "Feasibility study", zh: "可行性研究" }],
+    links: [
+      { label: { en: "Cambridge heart-sound research", zh: "剑桥心音研究" }, href: "/portfolio/cardiac-acoustics" },
+      { label: { en: "IEEE EMBS BHI 2026 poster", zh: "IEEE EMBS BHI 2026 海报" }, href: "/portfolio/ieee-bhi-2026-poster" },
+    ],
+    detail: [
+      { heading: { en: "Manuscript", zh: "稿件" }, body: { en: "Feng, S. I., Nussbaumer, M., Brubert, J., Rudd, J. H. F. & Agarwal, A. Signal quality of handheld multi-sensor heart-sound recordings before, during and after exercise: a healthy-volunteer feasibility study. Manuscript in final preparation.", zh: "Feng, S. I.、Nussbaumer, M.、Brubert, J.、Rudd, J. H. F. 和 Agarwal, A.。运动前、中及运动后的手持式多传感器心音记录信号质量：健康志愿者可行性研究。稿件正在做投稿前的最后准备。" } },
     ],
   },
   {
